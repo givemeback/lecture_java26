@@ -1,0 +1,25 @@
+package day01;
+
+import java.util.Scanner;
+
+public class CircleArea {
+
+	public static void main(String[] args) {
+		
+		final double PI = 3.14;
+		
+		Scanner sc = new Scanner(System.in);
+		
+		System.out.print("원의 반지름을 입력하세요(cm): ");
+		double radius = sc.nextDouble();
+		
+		double area = radius * radius * PI;
+		
+		System.out.printf("원의 넓이는 %.2fcm입니다.\n:", area);
+		
+		sc.close();
+		
+
+	}
+
+}
